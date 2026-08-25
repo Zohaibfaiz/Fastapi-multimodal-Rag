@@ -1,0 +1,17 @@
+# Virtual Environments
+venv312/
+venv/
+.venv/
+env/
+.env
+
+# Python Cache & Bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Logs & Data
+*.log
+qdrant_data/
